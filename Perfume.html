@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloom Fragrances</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f5f2;
+}
+
+header{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+    text-align:center;
+}
+
+.price{
+    color:#e91e63;
+    font-size:1.3rem;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+button{
+    background:#e91e63;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#c2185b;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#333;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 Bloom Fragrances</h1>
+    <p>Premium Floral & Musk Perfumes</p>
+</header>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600" alt="Jasmine Perfume">
+        <div class="card-content">
+            <h2>Jasmine Bliss</h2>
+            <p>Fresh jasmine floral fragrance.</p>
+            <div class="price">₹220</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600" alt="Musk Perfume">
+        <div class="card-content">
+            <h2>Royal Musk</h2>
+            <p>Warm and long-lasting musk aroma.</p>
+            <div class="price">₹280</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=600" alt="Rose Perfume">
+        <div class="card-content">
+            <h2>Rose Garden</h2>
+            <p>Elegant rose fragrance for daily use.</p>
+            <div class="price">₹250</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=600" alt="Floral Perfume">
+        <div class="card-content">
+            <h2>Floral Magic</h2>
+            <p>Mixed flower fragrance with fresh notes.</p>
+            <div class="price">₹299</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Bloom Fragrances | Contact: sales@bloomfragrances.com
+</footer>
+
+</body>
+</html>
